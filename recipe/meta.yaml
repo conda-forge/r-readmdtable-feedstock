@@ -3,7 +3,7 @@
 
 package:
   name: r-readmdtable
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 096a360bbd3d8b1a1caa0ca89d6e6a73aa402c4726ffd0db7e29c6e8fab541ad
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
